@@ -117,6 +117,318 @@
       "description": "Look up your contacts and your company directory.",
       "version": "0.1.0",
       "source": "./plugins/google-contacts"
+    },
+    {
+      "name": "microsoft-learn",
+      "description": "Search the official Microsoft documentation.",
+      "version": "0.1.0",
+      "source": "./plugins/microsoft-learn"
+    },
+    {
+      "name": "clickup",
+      "description": "See and update your ClickUp tasks.",
+      "version": "0.1.0",
+      "source": "./plugins/clickup"
+    },
+    {
+      "name": "miro",
+      "description": "Read and draw on your Miro boards.",
+      "version": "0.1.0",
+      "source": "./plugins/miro"
+    },
+    {
+      "name": "intercom",
+      "description": "Look up your Intercom conversations and contacts.",
+      "version": "0.1.0",
+      "source": "./plugins/intercom"
+    },
+    {
+      "name": "calendly",
+      "description": "See your Calendly meetings and event types.",
+      "version": "0.1.0",
+      "source": "./plugins/calendly"
+    },
+    {
+      "name": "dropbox",
+      "description": "Find and read your Dropbox files.",
+      "version": "0.1.0",
+      "source": "./plugins/dropbox"
+    },
+    {
+      "name": "coda",
+      "description": "Read and edit your Coda docs.",
+      "version": "0.1.0",
+      "source": "./plugins/coda"
+    },
+    {
+      "name": "basecamp",
+      "description": "Work with your Basecamp projects and to-dos.",
+      "version": "0.1.0",
+      "source": "./plugins/basecamp"
+    },
+    {
+      "name": "fireflies",
+      "description": "Search your meeting transcripts in Fireflies.",
+      "version": "0.1.0",
+      "source": "./plugins/fireflies"
+    },
+    {
+      "name": "granola",
+      "description": "Search your meeting notes in Granola.",
+      "version": "0.1.0",
+      "source": "./plugins/granola"
+    },
+    {
+      "name": "attio",
+      "description": "Work with your contacts and deals in Attio.",
+      "version": "0.1.0",
+      "source": "./plugins/attio"
+    },
+    {
+      "name": "close",
+      "description": "Work with your leads and deals in Close.",
+      "version": "0.1.0",
+      "source": "./plugins/close"
+    },
+    {
+      "name": "jotform",
+      "description": "Create forms and read their answers in Jotform.",
+      "version": "0.1.0",
+      "source": "./plugins/jotform"
+    },
+    {
+      "name": "surveymonkey",
+      "description": "Work with your surveys and their answers.",
+      "version": "0.1.0",
+      "source": "./plugins/surveymonkey"
+    },
+    {
+      "name": "gamma",
+      "description": "Create presentations and documents in Gamma.",
+      "version": "0.1.0",
+      "source": "./plugins/gamma"
+    },
+    {
+      "name": "wix",
+      "description": "Manage your Wix sites.",
+      "version": "0.1.0",
+      "source": "./plugins/wix"
+    },
+    {
+      "name": "webflow",
+      "description": "Manage your Webflow sites.",
+      "version": "0.1.0",
+      "source": "./plugins/webflow"
+    },
+    {
+      "name": "wordpress",
+      "description": "Manage your WordPress.com sites and posts.",
+      "version": "0.1.0",
+      "source": "./plugins/wordpress"
+    },
+    {
+      "name": "cloudinary",
+      "description": "Find and manage your images and videos in Cloudinary.",
+      "version": "0.1.0",
+      "source": "./plugins/cloudinary"
+    },
+    {
+      "name": "gitlab",
+      "description": "Work with your GitLab issues and merge requests.",
+      "version": "0.1.0",
+      "source": "./plugins/gitlab"
+    },
+    {
+      "name": "vercel",
+      "description": "Look into your Vercel projects and deployments.",
+      "version": "0.1.0",
+      "source": "./plugins/vercel"
+    },
+    {
+      "name": "netlify",
+      "description": "Work with your Netlify sites and deploys.",
+      "version": "0.1.0",
+      "source": "./plugins/netlify"
+    },
+    {
+      "name": "cloudflare",
+      "description": "Work with your Cloudflare Workers, storage and databases.",
+      "version": "0.1.0",
+      "source": "./plugins/cloudflare"
+    },
+    {
+      "name": "cloudflare-observability",
+      "description": "Read the logs of your Cloudflare Workers.",
+      "version": "0.1.0",
+      "source": "./plugins/cloudflare-observability"
+    },
+    {
+      "name": "cloudflare-docs",
+      "description": "Search the Cloudflare documentation.",
+      "version": "0.1.0",
+      "source": "./plugins/cloudflare-docs"
+    },
+    {
+      "name": "neon",
+      "description": "Work with your Neon Postgres databases.",
+      "version": "0.1.0",
+      "source": "./plugins/neon"
+    },
+    {
+      "name": "prisma",
+      "description": "Work with your Prisma Postgres databases.",
+      "version": "0.1.0",
+      "source": "./plugins/prisma"
+    },
+    {
+      "name": "railway",
+      "description": "Work with your Railway projects.",
+      "version": "0.1.0",
+      "source": "./plugins/railway"
+    },
+    {
+      "name": "postman",
+      "description": "Work with your Postman collections and APIs.",
+      "version": "0.1.0",
+      "source": "./plugins/postman"
+    },
+    {
+      "name": "buildkite",
+      "description": "Look into your Buildkite pipelines and builds.",
+      "version": "0.1.0",
+      "source": "./plugins/buildkite"
+    },
+    {
+      "name": "semgrep",
+      "description": "Scan your code for security problems.",
+      "version": "0.1.0",
+      "source": "./plugins/semgrep"
+    },
+    {
+      "name": "socket",
+      "description": "Check how safe a package is before adding it.",
+      "version": "0.1.0",
+      "source": "./plugins/socket"
+    },
+    {
+      "name": "resend",
+      "description": "Send and check emails from your Resend account.",
+      "version": "0.1.0",
+      "source": "./plugins/resend"
+    },
+    {
+      "name": "mux",
+      "description": "Work with your videos in Mux.",
+      "version": "0.1.0",
+      "source": "./plugins/mux"
+    },
+    {
+      "name": "sanity",
+      "description": "Read and edit your Sanity content.",
+      "version": "0.1.0",
+      "source": "./plugins/sanity"
+    },
+    {
+      "name": "contentful",
+      "description": "Read and edit your Contentful content.",
+      "version": "0.1.0",
+      "source": "./plugins/contentful"
+    },
+    {
+      "name": "launchdarkly",
+      "description": "See and change your feature flags.",
+      "version": "0.1.0",
+      "source": "./plugins/launchdarkly"
+    },
+    {
+      "name": "newrelic",
+      "description": "Look into the health and errors of your apps in New Relic.",
+      "version": "0.1.0",
+      "source": "./plugins/newrelic"
+    },
+    {
+      "name": "posthog",
+      "description": "Ask about your product analytics in PostHog.",
+      "version": "0.1.0",
+      "source": "./plugins/posthog"
+    },
+    {
+      "name": "amplitude",
+      "description": "Ask about your product analytics in Amplitude.",
+      "version": "0.1.0",
+      "source": "./plugins/amplitude"
+    },
+    {
+      "name": "mixpanel",
+      "description": "Ask about your product analytics in Mixpanel.",
+      "version": "0.1.0",
+      "source": "./plugins/mixpanel"
+    },
+    {
+      "name": "svelte",
+      "description": "Search the Svelte documentation and check your components.",
+      "version": "0.1.0",
+      "source": "./plugins/svelte"
+    },
+    {
+      "name": "huggingface",
+      "description": "Search models, datasets and papers on Hugging Face.",
+      "version": "0.1.0",
+      "source": "./plugins/huggingface"
+    },
+    {
+      "name": "deepwiki",
+      "description": "Ask how any public GitHub project works.",
+      "version": "0.1.0",
+      "source": "./plugins/deepwiki"
+    },
+    {
+      "name": "exa",
+      "description": "Search the web with Exa.",
+      "version": "0.1.0",
+      "source": "./plugins/exa"
+    },
+    {
+      "name": "tavily",
+      "description": "Search the web with Tavily.",
+      "version": "0.1.0",
+      "source": "./plugins/tavily"
+    },
+    {
+      "name": "apify",
+      "description": "Collect data from websites with Apify.",
+      "version": "0.1.0",
+      "source": "./plugins/apify"
+    },
+    {
+      "name": "globalping",
+      "description": "Check how a site responds from around the world.",
+      "version": "0.1.0",
+      "source": "./plugins/globalping"
+    },
+    {
+      "name": "kiwi",
+      "description": "Search flights on Kiwi.com.",
+      "version": "0.1.0",
+      "source": "./plugins/kiwi"
+    },
+    {
+      "name": "stripe",
+      "description": "Look up payments and customers in Stripe.",
+      "version": "0.1.0",
+      "source": "./plugins/stripe"
+    },
+    {
+      "name": "paypal",
+      "description": "Work with invoices and payments in PayPal.",
+      "version": "0.1.0",
+      "source": "./plugins/paypal"
+    },
+    {
+      "name": "azure",
+      "description": "Look into your Azure resources. Needs Node.js and the Azure CLI signed in.",
+      "version": "0.1.0",
+      "source": "./plugins/azure"
     }
   ]
 }

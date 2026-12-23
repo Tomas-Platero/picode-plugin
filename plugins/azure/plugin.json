@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "azure",
+  "version": "0.1.0",
+  "description": "Look into your Azure resources. Needs Node.js and the Azure CLI signed in."
+}

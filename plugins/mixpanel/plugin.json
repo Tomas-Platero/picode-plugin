@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mixpanel",
+  "version": "0.1.0",
+  "description": "Ask about your product analytics in Mixpanel."
+}

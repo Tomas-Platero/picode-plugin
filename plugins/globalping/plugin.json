@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "globalping",
+  "version": "0.1.0",
+  "description": "Check how a site responds from around the world."
+}

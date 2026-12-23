@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coda",
+  "version": "0.1.0",
+  "description": "Read and edit your Coda docs."
+}

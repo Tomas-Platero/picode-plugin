@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "socket",
+  "version": "0.1.0",
+  "description": "Check how safe a package is before adding it."
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "miro",
+  "version": "0.1.0",
+  "description": "Read and draw on your Miro boards."
+}

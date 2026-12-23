@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "newrelic",
+  "version": "0.1.0",
+  "description": "Look into the health and errors of your apps in New Relic."
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buildkite",
+  "version": "0.1.0",
+  "description": "Look into your Buildkite pipelines and builds."
+}
