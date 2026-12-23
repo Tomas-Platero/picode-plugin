@@ -63,6 +63,60 @@
       "description": "Work with your Supabase projects and databases.",
       "version": "0.1.0",
       "source": "./plugins/supabase"
+    },
+    {
+      "name": "gmail",
+      "description": "Search and read your Gmail and prepare drafts.",
+      "version": "0.1.0",
+      "source": "./plugins/gmail"
+    },
+    {
+      "name": "google-calendar",
+      "description": "See your calendar and manage events.",
+      "version": "0.1.0",
+      "source": "./plugins/google-calendar"
+    },
+    {
+      "name": "google-drive",
+      "description": "Find and read your files in Google Drive.",
+      "version": "0.1.0",
+      "source": "./plugins/google-drive"
+    },
+    {
+      "name": "google-docs",
+      "description": "Read and edit your Google Docs.",
+      "version": "0.1.0",
+      "source": "./plugins/google-docs"
+    },
+    {
+      "name": "google-sheets",
+      "description": "Read and edit your Google Sheets.",
+      "version": "0.1.0",
+      "source": "./plugins/google-sheets"
+    },
+    {
+      "name": "google-slides",
+      "description": "Read and edit your Google Slides.",
+      "version": "0.1.0",
+      "source": "./plugins/google-slides"
+    },
+    {
+      "name": "google-chat",
+      "description": "Read your Google Chat conversations and write messages.",
+      "version": "0.1.0",
+      "source": "./plugins/google-chat"
+    },
+    {
+      "name": "google-tasks",
+      "description": "See and add your Google Tasks.",
+      "version": "0.1.0",
+      "source": "./plugins/google-tasks"
+    },
+    {
+      "name": "google-contacts",
+      "description": "Look up your contacts and your company directory.",
+      "version": "0.1.0",
+      "source": "./plugins/google-contacts"
     }
   ]
 }

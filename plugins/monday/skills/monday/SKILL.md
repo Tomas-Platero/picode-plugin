@@ -7,4 +7,4 @@ description: Use when the person asks about monday.com. See and update your mond
 
 - Look up the board and its columns before writing to it.
 - Ask before deleting, sending or publishing anything.
-- If the app asks to sign in, tell the person to do it from the MCP servers page.
+- If the app asks to sign in, tell the person to do it from the Connectors page.

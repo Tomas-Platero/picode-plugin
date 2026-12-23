@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-contacts",
+  "version": "0.1.0",
+  "description": "Look up your contacts and your company directory."
+}

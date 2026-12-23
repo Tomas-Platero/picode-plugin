@@ -7,4 +7,4 @@ description: Use when the person asks about Zapier (Gmail, Calendar, Slack). Rea
 
 - Only the actions the person enabled in Zapier exist. If one is missing, say which action to enable there. Show the text of an email or message before sending it.
 - Ask before deleting, sending or publishing anything.
-- If the app asks to sign in, tell the person to do it from the MCP servers page.
+- If the app asks to sign in, tell the person to do it from the Connectors page.
