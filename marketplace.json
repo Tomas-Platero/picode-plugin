@@ -1,0 +1,68 @@
+{
+  "name": "picode-plugins",
+  "metadata": {
+    "description": "The main list of PiCode plugins"
+  },
+  "plugins": [
+    {
+      "name": "notion",
+      "description": "Search, read and write your Notion pages and databases.",
+      "version": "0.1.0",
+      "source": "./plugins/notion"
+    },
+    {
+      "name": "todoist",
+      "description": "See, add and complete your Todoist tasks.",
+      "version": "0.1.0",
+      "source": "./plugins/todoist"
+    },
+    {
+      "name": "linear",
+      "description": "Work with your Linear issues and projects.",
+      "version": "0.1.0",
+      "source": "./plugins/linear"
+    },
+    {
+      "name": "atlassian",
+      "description": "Work with Jira issues and Confluence pages.",
+      "version": "0.1.0",
+      "source": "./plugins/atlassian"
+    },
+    {
+      "name": "monday",
+      "description": "See and update your monday.com boards.",
+      "version": "0.1.0",
+      "source": "./plugins/monday"
+    },
+    {
+      "name": "airtable",
+      "description": "Read and edit your Airtable bases.",
+      "version": "0.1.0",
+      "source": "./plugins/airtable"
+    },
+    {
+      "name": "canva",
+      "description": "Find and create designs in Canva.",
+      "version": "0.1.0",
+      "source": "./plugins/canva"
+    },
+    {
+      "name": "zapier",
+      "description": "Reach Gmail, Google Calendar, Slack and many more apps through your Zapier account.",
+      "version": "0.1.0",
+      "source": "./plugins/zapier"
+    },
+    {
+      "name": "sentry",
+      "description": "Look into the errors of your apps in Sentry.",
+      "version": "0.1.0",
+      "source": "./plugins/sentry"
+    },
+    {
+      "name": "supabase",
+      "description": "Work with your Supabase projects and databases.",
+      "version": "0.1.0",
+      "source": "./plugins/supabase"
+    }
+  ]
+}
