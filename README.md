@@ -111,7 +111,15 @@ These use Google's own servers. Google only lets a registered app sign in, and P
 | [Google Tasks](plugins/google-tasks) | See and add your Google Tasks. |
 | [Google Contacts](plugins/google-contacts) | Look up your contacts and your company directory. |
 
-GitHub, Slack, HubSpot and Asana need a registered app too.
+### Apps you register
+
+These services only let a registered app sign in. Each copy of PiCode uses the app its owner registers with the service.
+
+| Plugin | What it does |
+| --- | --- |
+| [Asana](plugins/asana) | Work with your Asana tasks, projects and goals. |
+
+GitHub, Slack, HubSpot and Box need a registered app too.
 
 ## Create your own
 

@@ -11,6 +11,12 @@
       "source": "./plugins/notion"
     },
     {
+      "name": "asana",
+      "description": "Work with your Asana tasks, projects and goals.",
+      "version": "0.1.0",
+      "source": "./plugins/asana"
+    },
+    {
       "name": "todoist",
       "description": "See, add and complete your Todoist tasks.",
       "version": "0.1.0",
