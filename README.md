@@ -97,17 +97,15 @@ Outlook, Teams and OneDrive are not here: Microsoft only lets a registered app i
 
 ### Google
 
-These use Google's own servers. Google only lets a registered app sign in, and PiCode is not registered for everyone yet, so they do not connect for now.
+These use Google's own servers. Google only lets a registered app sign in, and PiCode is not registered for everyone yet, so PiCode shows them as coming soon.
 
 | Plugin | What it does |
 | --- | --- |
-| [Gmail](plugins/gmail) | Search and read your Gmail and prepare drafts. |
 | [Google Calendar](plugins/google-calendar) | See your calendar and manage events. |
 | [Google Drive](plugins/google-drive) | Find and read your files in Google Drive. |
 | [Google Docs](plugins/google-docs) | Read and edit your Google Docs. |
 | [Google Sheets](plugins/google-sheets) | Read and edit your Google Sheets. |
 | [Google Slides](plugins/google-slides) | Read and edit your Google Slides. |
-| [Google Chat](plugins/google-chat) | Read your Google Chat conversations and write messages. |
 | [Google Tasks](plugins/google-tasks) | See and add your Google Tasks. |
 | [Google Contacts](plugins/google-contacts) | Look up your contacts and your company directory. |
 

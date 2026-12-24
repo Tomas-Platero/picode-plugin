@@ -71,12 +71,6 @@
       "source": "./plugins/supabase"
     },
     {
-      "name": "gmail",
-      "description": "Search and read your Gmail and prepare drafts.",
-      "version": "0.1.0",
-      "source": "./plugins/gmail"
-    },
-    {
       "name": "google-calendar",
       "description": "See your calendar and manage events.",
       "version": "0.1.0",
@@ -105,12 +99,6 @@
       "description": "Read and edit your Google Slides.",
       "version": "0.1.0",
       "source": "./plugins/google-slides"
-    },
-    {
-      "name": "google-chat",
-      "description": "Read your Google Chat conversations and write messages.",
-      "version": "0.1.0",
-      "source": "./plugins/google-chat"
     },
     {
       "name": "google-tasks",
